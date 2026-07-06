@@ -88,3 +88,70 @@ img {
     border-radius: 12px;
     border: 4px solid #8d6e63;
 }
+/* Theme Toggle Button */
+#theme-toggle {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    color: #5d4037;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#theme-toggle:hover {
+    background-color: #ffd54f;
+}
+
+/* Dark Theme */
+.dark-theme {
+    background-color: #222;
+    color: white;
+}
+
+.dark-theme header {
+    background-color: #111;
+}
+
+.dark-theme section {
+    background-color: #333;
+    color: white;
+}
+
+.dark-theme article {
+    background-color: #444;
+    color: white;
+}
+
+.dark-theme footer {
+    background-color: #111;
+}
+/* Modal Styling */
+
+#info-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #5d4037;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#info-btn:hover {
+    background-color: #8d6e63;
+}
+
+#info-modal {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff3e0;
+    border: 2px solid #5d4037;
+    border-radius: 10px;
+}
+
+.dark-theme #info-modal {
+    background-color: #444;
+    color: white;
+}

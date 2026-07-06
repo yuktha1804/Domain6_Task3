@@ -21,6 +21,9 @@
         <a href="#">Menu</a> |
         <a href="#">Contact</a>
     </nav>
+    <button id="theme-toggle" aria-pressed="false">
+    🌙 Dark Mode
+</button>
 </header>
 <main>
 
@@ -57,9 +60,46 @@
 </article>
 
 </main>
+<section>
+    <h2>Contact Us</h2>
+
+    <form id="contact-form">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="form-message"></p>
+</section>
+<section>
+    <button id="info-btn" aria-haspopup="dialog">
+        More Info
+    </button>
+
+    <div id="info-modal" aria-hidden="true">
+        <h2>Bean Haven Café</h2>
+
+        <p>
+            We are open every day from 8:00 AM to 10:00 PM.
+            Thank you for visiting Bean Haven Café!
+        </p>
+
+        <button id="close-modal">
+            Close
+        </button>
+    </div>
+</section>
 <footer>
     <p>&copy; 2026 Bean Haven Café. All Rights Reserved.</p>
 </footer>
+<script src="scripts/main.js"></script>
 
 </body>
 
